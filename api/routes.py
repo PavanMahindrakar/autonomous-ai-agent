@@ -15,7 +15,7 @@ router = APIRouter(
 )
 
 
-@router.get("/", tags=["Health"])
+@router.get("/health", tags=["Health"])
 async def health_check():
     logger.info("Health check requested.")
 

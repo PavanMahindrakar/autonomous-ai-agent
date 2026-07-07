@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Autonomous AI Agent</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+
+    <div id="loading-overlay" class="loading-overlay">
+
+        <div class="loader"></div>
+
+        <h2>🤖 Autonomous Agent Working...</h2>
+
+        <p id="loading-status">
+            Planning execution...
+        </p>
+
+    </div>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <header>
+
+            <h1>🤖 Autonomous AI Agent</h1>
+
+            <p>
+                Planner • Executor • Document Generator
+            </p>
+
+        </header>
+
+        <!-- User Request -->
+
+        <section class="card">
+
+            <h2>User Request</h2>
+
+            <textarea
+                id="request"
+                placeholder="Enter your business request here..."
+            ></textarea>
+
+            <button id="generate-btn">
+                🚀 Generate Document
+            </button>
+
+        </section>
+
+        <!-- Status -->
+
+        <section class="card">
+
+            <h2>Status</h2>
+
+            <p id="status-message">
+                Waiting for request...
+            </p>
+
+        </section>
+
+        <!-- Plan + Metadata -->
+
+        <div class="grid">
+
+            <section class="card">
+
+                <h2>Execution Plan</h2>
+
+                <ul id="task-list">
+
+                    <li>No tasks generated.</li>
+
+                </ul>
+
+            </section>
+
+            <section class="card">
+
+                <h2>Execution Metadata</h2>
+
+                <div id="metadata">
+
+                    <p>Total Tasks: -</p>
+                    <p>Completed: -</p>
+                    <p>Failed: -</p>
+                    <p>Execution Time: -</p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Execution Summary -->
+
+        <section class="card">
+
+            <h2>Execution Summary</h2>
+
+            <div id="summary">
+
+                Waiting...
+
+            </div>
+
+        </section>
+
+        <!-- Generated Document -->
+
+        <section class="card">
+
+            <h2>Generated Document</h2>
+
+            <p id="document-path">
+
+                No document generated.
+
+            </p>
+
+            <a
+                id="download-link"
+                href="#"
+                target="_blank"
+                style="display:none;"
+            >
+                📄 Open Generated Document
+            </a>
+
+        </section>
+
+    </div>
+
+    <script src="/static/js/script.js"></script>
+
+</body>
+
+</html>
